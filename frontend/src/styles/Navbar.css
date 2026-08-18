@@ -1,0 +1,204 @@
+/* =========================================================
+   COLDWATCH NAVBAR
+   ========================================================= */
+
+.navbar {
+  height: 70px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 0 28px;
+
+  background: #ffffff;
+
+  border-bottom: 1px solid #e5e7eb;
+
+  position: sticky;
+  top: 0;
+
+  z-index: 90;
+}
+
+/* =========================================================
+   LEFT SIDE
+   ========================================================= */
+
+.navbar-left {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.navbar-title {
+  color: #0f172a;
+
+  font-size: 18px;
+  font-weight: 700;
+
+  letter-spacing: -0.2px;
+}
+
+.navbar-subtitle {
+  margin-top: 3px;
+
+  color: #64748b;
+
+  font-size: 11px;
+  font-weight: 500;
+
+  text-transform: capitalize;
+}
+
+/* =========================================================
+   RIGHT SIDE
+   ========================================================= */
+
+.navbar-right {
+  display: flex;
+  align-items: center;
+
+  gap: 18px;
+}
+
+/* =========================================================
+   SYSTEM STATUS
+   ========================================================= */
+
+.navbar-status {
+  display: flex;
+  align-items: center;
+
+  gap: 7px;
+
+  padding: 7px 11px;
+
+  background: #f0fdf4;
+
+  border: 1px solid #dcfce7;
+
+  border-radius: 20px;
+
+  color: #15803d;
+
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.status-dot {
+  width: 7px;
+  height: 7px;
+
+  background: #22c55e;
+
+  border-radius: 50%;
+
+  box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.12);
+}
+
+/* =========================================================
+   NOTIFICATION
+   ========================================================= */
+
+.navbar-icon-button {
+  width: 38px;
+  height: 38px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid #e2e8f0;
+
+  background: #ffffff;
+
+  border-radius: 9px;
+
+  color: #475569;
+
+  cursor: pointer;
+
+  transition: all 0.18s ease;
+}
+
+.navbar-icon-button:hover {
+  background: #f8fafc;
+
+  color: #2563eb;
+
+  border-color: #bfdbfe;
+}
+
+.navbar-icon-button svg {
+  font-size: 21px;
+}
+
+/* =========================================================
+   USER
+   ========================================================= */
+
+.navbar-user {
+  display: flex;
+  align-items: center;
+
+  gap: 9px;
+
+  padding-left: 16px;
+
+  border-left: 1px solid #e2e8f0;
+}
+
+.navbar-user-icon {
+  font-size: 36px !important;
+
+  color: #2563eb;
+}
+
+.navbar-user-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.navbar-user-name {
+  color: #1e293b;
+
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.navbar-user-role {
+  margin-top: 2px;
+
+  color: #94a3b8;
+
+  font-size: 9px;
+}
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 800px) {
+
+  .navbar {
+    padding: 0 16px;
+  }
+
+  .navbar-subtitle {
+    display: none;
+  }
+
+  .navbar-status {
+    display: none;
+  }
+
+  .navbar-user-info {
+    display: none;
+  }
+
+  .navbar-user {
+    padding-left: 10px;
+  }
+
+}

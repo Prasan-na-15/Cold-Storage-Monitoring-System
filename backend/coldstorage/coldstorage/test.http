@@ -1,0 +1,10 @@
+POST http://localhost:8080/api/predict
+Content-Type: application/json
+
+{
+  "temperature": 8,
+  "humidity": 90,
+  "doorStatus": "Open",
+  "product": "Milk",
+  "daysStored": 5
+}
